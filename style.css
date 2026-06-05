@@ -1,0 +1,275 @@
+* {
+    box-sizing: border-box;
+}
+
+@media(min-width:100px) {
+    .one {
+        width: 100%;
+        height: 300px;
+    }
+
+    .photo1 {
+        width: 40%;
+        height: 170px;
+        float: left;
+    }
+
+    .photo11 {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+    }
+
+    .two {
+        float: left;
+        width: 59%;
+        margin-left: 1%;
+    }
+
+    .arch {
+        width: 100%;
+        height: 30px;
+        text-align: center;
+        margin-bottom: 3%;
+    }
+
+    .knopka {
+        width: 50%;
+        height: 30px;
+        background-color: rgb(54, 54, 250);
+        border: 1px solid rgb(54, 54, 250);
+        color: white;
+        float: left;
+        margin-left: 15%;
+    }
+
+    .k1 {
+        width: 100%;
+        height: 70px;
+    }
+
+    .knopk {
+        width: 20%;
+        height: 30px;
+        background-color: rgb(54, 54, 250);
+        border: 1px solid rgb(54, 54, 250);
+        float: left;
+        margin-left: 1.5%;
+    }
+
+    .info2 {
+        width: 100%;
+        height: 60px;
+        text-align: center;
+    }
+
+    .p1 {
+        margin-top: 3%;
+        float: left;
+    }
+
+    .info3 {
+        float: inline-start;
+        font-family: cursive;
+    }
+
+    .photo {
+        width: 100%;
+        background-color: aqua;
+    }
+
+    .phot1 {
+        width: 33%;
+        height: 200px;
+        float: left;
+        padding: 5px;
+    }
+
+}
+
+@media(min-width:768px) {
+    .one {
+        display: block;
+        width: 100%;
+        height: 300px;
+    }
+
+    .photo1 {
+        width: 20%;
+        height: 170px;
+        float: left;
+    }
+
+    .photo11 {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+    }
+
+    .two {
+        float: left;
+        width: 70%;
+        margin-left: 1%;
+    }
+
+    .arch {
+        width: 100%;
+        height: 30px;
+        text-align: center;
+        margin-bottom: 3%;
+    }
+
+    .knopka {
+        width: 50%;
+        height: 30px;
+        background-color: rgb(54, 54, 250);
+        border: 1px solid rgb(54, 54, 250);
+        color: white;
+        float: left;
+        margin-left: 15%;
+    }
+
+    .k1 {
+        width: 100%;
+        height: 70px;
+    }
+
+    .knopk {
+        width: 20%;
+        height: 30px;
+        background-color: rgb(54, 54, 250);
+        border: 1px solid rgb(54, 54, 250);
+        float: left;
+        margin-left: 1.5%;
+    }
+
+    .info2 {
+        width: 100%;
+        height: 60px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .p1 {
+        float: left;
+        margin-top: 3%;
+        float: left;
+        text-align: center;
+        margin-left: 3%;
+    }
+
+    .info2 {
+        float: inline-start;
+        text-align: center;
+
+    }
+
+    .info3 {
+        float: inline-start;
+        font-family: cursive;
+    }
+
+    .photo {
+        width: 100%;
+        background-color: aqua;
+    }
+
+    .phot1 {
+        width: 33%;
+        height: 400px;
+        float: left;
+        padding: 5px;
+    }
+}
+
+
+@media(min-width:1024px) {
+    .one {
+        width: 100%;
+        height: 200px;
+    }
+
+    .arch {
+        width: 10%;
+        float: left;
+    }
+
+    .photo1 {
+        width: 10%;
+        height: 200px;
+        float: left;
+    }
+
+    .photo11 {
+        width: 100%;
+        height: 150px;
+        border-radius: 50%;
+    }
+
+    .two {
+        width: 89%;
+        float: left;
+        padding: 20px;
+    }
+
+    .archie {
+        float: left;
+    }
+
+    .k1 {
+        width: 140%;
+        height: 50px;
+    }
+
+    .knopka {
+        margin-left: 3%;
+        float: left;
+        width: 10%;
+        height: 30px;
+        background-color: rgb(54, 54, 250);
+        border: 1px solid rgb(54, 54, 250);
+        color: white;
+
+    }
+
+    .knopk {
+        margin-left: 0.5%;
+        float: left;
+        width: 2.5%;
+        height: 30px;
+        background-color: rgb(54, 54, 250);
+        border: 1px solid rgb(54, 54, 250);
+        color: white;
+    }
+
+    .info2 {
+        height: 50px;
+        float: left;
+        width: 100%;
+    }
+
+    .p1 {
+        float: left;
+        margin-right: 1%;
+    }
+
+    .info3 {
+        height: 70px;
+    }
+        .info3 {
+        float: inline-start;
+        font-family: cursive;
+    }
+
+    .photo {
+        width: 100%;
+        background-color: aqua;
+    }
+        .phot1 {
+        width: 33%;
+        height: 400px;
+        float: left;
+        padding: 5px;
+    }
+}
